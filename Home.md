@@ -1,5 +1,9 @@
 Welcome to the Gearboy wiki!
 
+# How to Submit a Bug
+
+Please include the version number, your device, and the log files.
+
 # Save Files
 
 Save files are stored in `/home/phablet/.local/share/gearboy.rpattison/`. Filenames are created from the name of the game stored in the cartridge. These names are short abbreviations that uniquely identify a game, so it should be easy enough to find the correct `.gearboy` save file for your game. To get access to your save you can use [Ubuntu File Manager](https://uappexplorer.com/app/com.ubuntu.filemanager) by enabling the unlocking full access and show hidden file options in the menus. Save files are automatically loaded for your game at startup, you should only need the save file for backup.
