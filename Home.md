@@ -11,3 +11,8 @@ Save files are stored in `/home/phablet/.local/share/gearboy.rpattison/`. Filena
 # Log Files
 
 To access log files to help with bug reporting. Install [Log Viewer](https://uappexplorer.com/app/com.ubuntu.developer.vtuson.logviewer). Open log viewer and navigate to the log file `application-click-gearboy.rpattison_gearboy_MAJOR.MINOR.log` where MAJOR and MINOR are the version you are submitting a report for. In the log file, the menu allows you to export to pastebin and will copy the url to your clipboard. Please include this url in any bug reports.
+
+
+# Vibrations
+
+Haptic feedback / vibrations are enabled and disabled system wide through the *System Settings* app. Open the Sound settings and look under "Other sounds", there you can enable or disable "Other vibrations". 
